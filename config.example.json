@@ -1,0 +1,30 @@
+{
+  "project": "../existing-saas",
+  "clientFile": "src/lib/supabase/client.ts",
+  "clientKind": "factory",
+  "clientExport": "createClient",
+  "router": "auto",
+  "routeMode": "page",
+  "routeParent": "",
+  "route": "service-requests",
+  "table": "service_requests",
+  "title": "Service requests",
+  "categories": [
+    "General",
+    "Technical",
+    "Billing"
+  ],
+  "statuses": [
+    "Submitted",
+    "In progress",
+    "Resolved",
+    "Closed"
+  ],
+  "defaultStatus": "Submitted",
+  "subjectMax": 150,
+  "descriptionMax": 5000,
+  "pageSize": 20,
+  "migrationDir": "supabase/migrations",
+  "onUserDelete": "restrict",
+  "statusWriter": "service_role"
+}
