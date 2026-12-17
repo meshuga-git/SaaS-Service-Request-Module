@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: App Router, source folder and output files
+ok 1 - App Router, source folder and output files
+  ---
+  duration_ms: 13.417234
+  type: 'test'
+  ...
+# Subtest: Pages Router in root
+ok 2 - Pages Router in root
+  ---
+  duration_ms: 2.101928
+  type: 'test'
+  ...
+# Subtest: nested route group inherits host layout
+ok 3 - nested route group inherits host layout
+  ---
+  duration_ms: 3.017789
+  type: 'test'
+  ...
+# Subtest: component-only mode needs no router
+ok 4 - component-only mode needs no router
+  ---
+  duration_ms: 1.45979
+  type: 'test'
+  ...
+# Subtest: instance adapter and default export
+ok 5 - instance adapter and default export
+  ---
+  duration_ms: 2.271374
+  type: 'test'
+  ...
+# Subtest: existing files untouched and repeat install fails
+ok 6 - existing files untouched and repeat install fails
+  ---
+  duration_ms: 5.344506
+  type: 'test'
+  ...
+# Subtest: static collision through route group rejected
+ok 7 - static collision through route group rejected
+  ---
+  duration_ms: 1.749967
+  type: 'test'
+  ...
+# Subtest: ambiguous routers require choice
+ok 8 - ambiguous routers require choice
+  ---
+  duration_ms: 2.064722
+  type: 'test'
+  ...
+# Subtest: invalid values rejected
+ok 9 - invalid values rejected
+  ---
+  duration_ms: 1.551048
+  type: 'test'
+  ...
+# Subtest: server client and privileged key markers refused
+ok 10 - server client and privileged key markers refused
+  ---
+  duration_ms: 1.340721
+  type: 'test'
+  ...
+# Subtest: missing browser client refused
+ok 11 - missing browser client refused
+  ---
+  duration_ms: 0.872535
+  type: 'test'
+  ...
+# Subtest: symlink path refused
+ok 12 - symlink path refused
+  ---
+  duration_ms: 2.318996
+  type: 'test'
+  ...
+# Subtest: SQL values escaped and test delimiter cannot be injected
+ok 13 - SQL values escaped and test delimiter cannot be injected
+  ---
+  duration_ms: 0.960247
+  type: 'test'
+  ...
+# Subtest: generated SQL contains least-privilege controls (static)
+ok 14 - generated SQL contains least-privilege controls (static)
+  ---
+  duration_ms: 1.213179
+  type: 'test'
+  ...
+# Subtest: race collision rolls back newly written files, preserves foreign file
+ok 15 - race collision rolls back newly written files, preserves foreign file
+  ---
+  duration_ms: 4.07326
+  type: 'test'
+  ...
+# Subtest: CLI dry-run and noninteractive install
+ok 16 - CLI dry-run and noninteractive install
+  ---
+  duration_ms: 160.855016
+  type: 'test'
+  ...
+# Subtest: interactive full installation with piped input
+ok 17 - interactive full installation with piped input
+  ---
+  duration_ms: 57.5844
+  type: 'test'
+  ...
+# Subtest: cancel confirmation leaves project unchanged
+ok 18 - cancel confirmation leaves project unchanged
+  ---
+  duration_ms: 42.923091
+  type: 'test'
+  ...
+# Subtest: generated UI filters history and binds write to captured account (static)
+ok 19 - generated UI filters history and binds write to captured account (static)
+  ---
+  duration_ms: 1.517939
+  type: 'test'
+  ...
+# Subtest: configurable account deletion and status writer
+ok 20 - configurable account deletion and status writer
+  ---
+  duration_ms: 1.055541
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 400.763532

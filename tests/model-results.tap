@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: valid fields pass
+ok 1 - valid fields pass
+  ---
+  duration_ms: 1.123584
+  type: 'test'
+  ...
+# Subtest: trim subject and description
+ok 2 - trim subject and description
+  ---
+  duration_ms: 0.276016
+  type: 'test'
+  ...
+# Subtest: required subject, description and category
+ok 3 - required subject, description and category
+  ---
+  duration_ms: 0.171258
+  type: 'test'
+  ...
+# Subtest: subject and description boundaries
+ok 4 - subject and description boundaries
+  ---
+  duration_ms: 0.523068
+  type: 'test'
+  ...
+# Subtest: Unicode code point limits
+ok 5 - Unicode code point limits
+  ---
+  duration_ms: 0.345731
+  type: 'test'
+  ...
+# Subtest: category whitelist is exact
+ok 6 - category whitelist is exact
+  ---
+  duration_ms: 0.173472
+  type: 'test'
+  ...
+# Subtest: React TSX transpiles (syntax only, not typecheck or render)
+ok 7 - React TSX transpiles (syntax only, not typecheck or render)
+  ---
+  duration_ms: 76.519121
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 443.833453
